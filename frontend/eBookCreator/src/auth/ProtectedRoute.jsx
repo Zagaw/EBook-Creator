@@ -1,11 +1,11 @@
 import React from 'react'
-import { Form, Navigate, useLocation } from 'react-router-dom';
+import { Navigate, useLocation } from 'react-router-dom';
+import { useAuth } from '../context/authContext';
 
 const ProtectedRoute = ({children}) => {
 
-  const isAuthenticated = false;
-  const loading = false;
   const location = useLocation();
+  const {isAuthenticated, loading} = useAuth();
 
   if (loading) {
     return <div>Loading.....</div>

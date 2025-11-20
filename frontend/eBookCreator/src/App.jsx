@@ -1,6 +1,5 @@
 import React from "react";
 import {Routes, Route} from "react-router-dom";
-import ProtectedRoute from "./components/auth/ProtectedRoute";
 import LoginPage from "./pages/LoginPage";
 import LandingPage from "./pages/LandingPage";
 import SignupPage from "./pages/SignupPage";
@@ -8,6 +7,7 @@ import DashboardPage from "./pages/DashboardPage";
 import EditorPage from "./pages/EditorPage";
 import ViewBookPage from "./pages/ViewBookPage";
 import ProfilePage from "./pages/ProfilePage";
+import ProtectedRoute from "./auth/ProtectedRoute";
 
 const App = () => {
   return (
